@@ -1,0 +1,40 @@
+/* საერთო სტილი */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  margin: 0;
+}
+
+/* კონტეინერი */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+/* სათაური */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+.contentConteiner {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.MyTitle {
+  border: 1px solid black;
+}
+
+.MyTitle {
+  border: 1px solid black;
+}
